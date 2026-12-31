@@ -11,7 +11,7 @@ require (
 	github.com/grpc-ecosystem/go-grpc-middleware v1.0.0
 	github.com/h2non/gock v1.0.12
 	github.com/jmoiron/sqlx v0.0.0-20180228184624-cf35089a1979
-	github.com/julienschmidt/httprouter v0.0.0-20150421170007-8c199fb6259f
+	github.com/julienschmidt/httprouter v1.3.0
 	github.com/lib/pq v1.12.3
 	github.com/pkg/errors v0.8.0
 	github.com/rs/zerolog v1.11.0
