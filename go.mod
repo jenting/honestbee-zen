@@ -10,7 +10,7 @@ require (
 	github.com/graph-gophers/graphql-go v1.11.3
 	github.com/grpc-ecosystem/go-grpc-middleware v1.0.0
 	github.com/h2non/gock v1.0.12
-	github.com/jmoiron/sqlx v0.0.0-20180228184624-cf35089a1979
+	github.com/jmoiron/sqlx v1.4.0
 	github.com/julienschmidt/httprouter v1.3.0
 	github.com/lib/pq v1.12.3
 	github.com/pkg/errors v0.8.0
@@ -24,15 +24,12 @@ require (
 
 require (
 	github.com/davecgh/go-spew v1.1.1 // indirect
-	github.com/go-sql-driver/mysql v1.4.0 // indirect
-	github.com/mattn/go-sqlite3 v1.9.0 // indirect
 	github.com/nbio/st v0.0.0-20140626010706-e9e8d9816f32 // indirect
 	github.com/opentracing/opentracing-go v1.2.0 // indirect
 	github.com/philhofer/fwd v1.0.0 // indirect
 	github.com/tinylib/msgp v1.0.2 // indirect
 	golang.org/x/sys v0.51.0 // indirect
 	golang.org/x/text v0.45.0 // indirect
-	google.golang.org/appengine v1.2.0 // indirect
 	google.golang.org/genproto/googleapis/rpc v0.0.0-20261221170044-6871568f69e5 // indirect
 	google.golang.org/protobuf v1.36.12 // indirect
 )
