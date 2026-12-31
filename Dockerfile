@@ -1,4 +1,4 @@
-FROM golang:1.11-alpine AS build-stage
+FROM golang:1.26-alpine AS build-stage
 
 ENV GO111MODULE=on
 
